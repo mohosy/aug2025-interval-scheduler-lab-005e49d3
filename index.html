@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interval Scheduler Lab</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Interval Scheduler Lab</h1>
+    <p>Try the greedy interval scheduling algorithm and compare against your manual picks.</p>
+
+    <div class="controls">
+      <label>Number of intervals
+        <input id="count" type="number" min="5" max="40" value="16" />
+      </label>
+      <label>Timeline max
+        <input id="max-time" type="number" min="20" max="200" value="80" />
+      </label>
+      <button id="generate">generate intervals</button>
+      <button id="solve">run greedy solve</button>
+      <button id="clear">clear picks</button>
+    </div>
+
+    <p id="stats">Ready.</p>
+    <div id="timeline" class="timeline"></div>
+
+    <section class="card">
+      <h2>Selection Summary</h2>
+      <p id="summary">No intervals selected yet.</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
